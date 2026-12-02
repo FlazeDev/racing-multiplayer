@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://dvf8u622hqxxe"]
+
+[ext_resource type="Material" uid="uid://dqrauo23hx24s" path="res://addons/prototype-texture/PROTOTYPE_GRAY.tres" id="1_5ms4e"]
+[ext_resource type="PackedScene" uid="uid://dgnv8fyrcnvh0" path="res://Scenes/player.tscn" id="2_shgkq"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ujyaq"]
+size = Vector3(40, 1, 40)
+
+[sub_resource type="BoxMesh" id="BoxMesh_oy2kj"]
+size = Vector3(40, 1, 40)
+
+[sub_resource type="Environment" id="Environment_5ms4e"]
+ambient_light_color = Color(1, 1, 1, 1)
+ambient_light_energy = 7.93
+
+[node name="TestLevel" type="Node3D" unique_id=455765625]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1479539531]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=121547965]
+shape = SubResource("BoxShape3D_ujyaq")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D" unique_id=1238080191]
+material_override = ExtResource("1_5ms4e")
+mesh = SubResource("BoxMesh_oy2kj")
+
+[node name="RigidBody3D" parent="." unique_id=1884562147 instance=ExtResource("2_shgkq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3920519, 0)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=702235365]
+environment = SubResource("Environment_5ms4e")

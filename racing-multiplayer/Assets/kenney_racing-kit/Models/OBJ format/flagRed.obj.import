@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dura1n82snx8m"
+path="res://.godot/imported/flagRed.obj-ff3fe46b49d51aac30ed0c16ca8c681c.mesh"
+
+[deps]
+
+files=["res://.godot/imported/flagRed.obj-ff3fe46b49d51aac30ed0c16ca8c681c.mesh"]
+
+source_file="res://Assets/kenney_racing-kit/Models/OBJ format/flagRed.obj"
+dest_files=["res://.godot/imported/flagRed.obj-ff3fe46b49d51aac30ed0c16ca8c681c.mesh", "res://.godot/imported/flagRed.obj-ff3fe46b49d51aac30ed0c16ca8c681c.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false
